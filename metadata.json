@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dhwani Gangal | Academic Portfolio",
+  "description": "Official academic and research portfolio of Dhwani Gangal, Assistant Professor of Physics and theoretical cosmologist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
